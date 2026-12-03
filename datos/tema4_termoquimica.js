@@ -290,10 +290,10 @@ baseDatosTemas["tema4"] = {
                 },
                 {
                     titulo: "Entalpía de hidrogenación",
-                    enunciado: "Calcula la entalpía de hidrogenación del 1,3-butadieno a butano. <br><br> Datos: \\(E(\\ce{C=C})=613\\); \\(E(\\ce{H-H})=436\\); \\(E(\\ce{C-H})=414\\); \\(E(\\ce{C-C})=347\\ \\text{kJ/mol}\\).<br> <strong>Solución: \\(-252\\ \\text{kJ}\\).</strong>",
+                    enunciado: "Calcula la entalpía de hidrogenación del buta-1,3-dieno a butano. <br><br> Datos: \\(E(\\ce{C=C})=613\\); \\(E(\\ce{H-H})=436\\); \\(E(\\ce{C-H})=414\\); \\(E(\\ce{C-C})=347\\ \\text{kJ/mol}\\).<br> <strong>Solución: \\(-252\\ \\text{kJ}\\).</strong>",
                     solucion: `
                         <div class='paso'>
-                            \\[\\ce{CH2=CH-CH=CH2 + 2H2 -> CH3-CH2-CH2-CH3}\\]
+                            \\[\\ce{CH2=CH-CH=CH2 + 2 H2 -> CH3-CH2-CH2-CH3}\\]
                             \\[\\Delta H = [2(613)+347+6(414)+2(436)] - [3(347)+10(414)]\\]
                             \\[= -252\\ \\text{kJ}\\]
                             <strong>Solución: \\(-252\\ \\text{kJ}\\).</strong>
