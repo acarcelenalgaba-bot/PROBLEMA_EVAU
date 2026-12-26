@@ -80,7 +80,7 @@ function imprimirProblemas(incluirSolucion) {
                 content: counter(page);
                 font-family: 'Segoe UI', Arial, sans-serif;
                 font-size: 11px;
-                color: #64748b; !important;
+                color: #64748b !important;
             }
         }
 
