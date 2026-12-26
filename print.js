@@ -185,11 +185,68 @@ function imprimirProblemas(incluirSolucion) {
             margin: 4px 0 0 0;
         }
 
-        @media print {
+/*         @media print {
             body { padding: 0; max-width: 100%; }
             .bloque-problema { page-break-inside: avoid; break-inside: avoid; box-shadow: none; }
             .separador-categoria.salto-pagina { page-break-before: always; break-before: page; }
-        }
+        } */
+@media print {
+    body {
+        padding: 0;
+        max-width: 100%;
+    }
+    .header-pdf {
+        padding-bottom: 8px;
+        margin-bottom: 14px;
+    }
+    .header-pdf h1 { font-size: 20px; }
+    .separador-categoria {
+        margin-top: 10px;
+        margin-bottom: 14px;
+    }
+    .banner-categoria {
+        padding: 10px 16px;
+    }
+    .bloque-problema {
+        box-shadow: none;
+        padding: 12px 16px;
+        margin-bottom: 14px;
+        /* Importante: asegurarse de que NO esté break-inside: avoid aquí */
+        page-break-inside: auto;
+        break-inside: auto;
+    }
+    .cabecera-problema {
+        /* Evita el bug de paginación de Flexbox en Firefox */
+        display: block;
+        break-after: avoid;
+        page-break-after: avoid;
+    }
+    .badge-num {
+        display: inline-block;
+        margin-right: 8px;
+    }
+    .titulo-problema {
+        display: inline;
+    }
+    .enunciado, .seccion-solucion {
+        font-size: 13.5px;
+        line-height: 1.45;
+    }
+    .seccion-solucion {
+        margin-top: 10px;
+        padding: 10px 14px;
+    }
+    .seccion-solucion .paso {
+        margin-bottom: 8px;
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+    .separador-categoria.salto-pagina {
+        page-break-before: always;
+        break-before: page;
+    }
+}
+
     </style>
     <script>
         window.MathJax = {
